@@ -1,0 +1,4 @@
+/**:
+  ros__parameters:
+    beta: 1.0
+    model_filename: "best_model.pth"
